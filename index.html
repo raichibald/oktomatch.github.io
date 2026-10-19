@@ -53,10 +53,10 @@
 }
     </script>
 </head>
-<body>
+<body id="top">
     <a class="skip" href="#main">Skip to content</a>
 
-    <header class="site-header" id="top">
+    <header class="site-header">
         <div class="wrap bar">
             <a class="brand" href="#top" aria-label="Oktomatch home">
                 <img src="assets/icon-192.webp" width="36" height="36" alt="" />
@@ -91,9 +91,9 @@
                     </ul>
                 </div>
                 <div class="stack">
-                        <img src="assets/shots/03.webp" width="560" height="1217" alt="Two lanes at once on Medium" decoding="async" />
-                        <img src="assets/shots/01.webp" width="560" height="1217" alt="Swipe up if it matches, down if it doesn&rsquo;t" decoding="async" />
-                        <img src="assets/shots/04.webp" width="560" height="1217" alt="Three lanes on Hard" decoding="async" />
+                        <img src="assets/shots/03.webp" width="560" height="1217" alt="Two lanes: Medium doubles the shapes you have to track." decoding="async" />
+                        <img src="assets/shots/01.webp" width="560" height="1217" alt="Swipe up: Up if it matches, down if it doesn&rsquo;t. That is the whole game." decoding="async" />
+                        <img src="assets/shots/04.webp" width="560" height="1217" alt="Three lanes: Hard only scores when every lane is right." decoding="async" />
                 </div>
             </div>
         </section>
@@ -115,27 +115,25 @@
 
         <section class="section" id="screens" aria-labelledby="screens-title">
             <div class="wrap">
-                <div class="gallery-head">
-                    <div>
-                        <p class="eyebrow">Screens</p>
-                        <h2 id="screens-title">A look inside</h2>
-                    </div>
-                    <div class="arrows">
-                        <button class="arrow" id="g-prev" type="button" aria-label="Previous screens"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
-                        <button class="arrow" id="g-next" type="button" aria-label="Next screens"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
-                    </div>
+                <p class="eyebrow">Screens</p>
+                <h2 id="screens-title">A look inside</h2>
+            </div>
+            <div class="gallery">
+                <div class="gallery-track" tabindex="0" aria-label="Oktomatch screenshots">
+                    <figure><img src="assets/shots/01.webp" width="560" height="1217" alt="Swipe up: Up if it matches, down if it doesn&rsquo;t. That is the whole game." loading="lazy" decoding="async" /><figcaption><strong>Swipe up</strong>Up if it matches, down if it doesn&rsquo;t. That is the whole game.</figcaption></figure>
+                    <figure><img src="assets/shots/02.webp" width="560" height="1217" alt="60 Seconds: Score as high as you can before time runs out." loading="lazy" decoding="async" /><figcaption><strong>60 Seconds</strong>Score as high as you can before time runs out.</figcaption></figure>
+                    <figure><img src="assets/shots/03.webp" width="560" height="1217" alt="Two lanes: Medium doubles the shapes you have to track." loading="lazy" decoding="async" /><figcaption><strong>Two lanes</strong>Medium doubles the shapes you have to track.</figcaption></figure>
+                    <figure><img src="assets/shots/04.webp" width="560" height="1217" alt="Three lanes: Hard only scores when every lane is right." loading="lazy" decoding="async" /><figcaption><strong>Three lanes</strong>Hard only scores when every lane is right.</figcaption></figure>
+                    <figure><img src="assets/shots/05.webp" width="560" height="1217" alt="Pick your pressure: Two modes, three difficulties. Earn your way up." loading="lazy" decoding="async" /><figcaption><strong>Pick your pressure</strong>Two modes, three difficulties. Earn your way up.</figcaption></figure>
+                    <figure><img src="assets/shots/06.webp" width="560" height="1217" alt="Sudden Death: No clock. One wrong swipe ends the run." loading="lazy" decoding="async" /><figcaption><strong>Sudden Death</strong>No clock. One wrong swipe ends the run.</figcaption></figure>
+                    <figure><img src="assets/shots/07.webp" width="560" height="1217" alt="Deadlines: Every shape has one, and it gets shorter as your score climbs." loading="lazy" decoding="async" /><figcaption><strong>Deadlines</strong>Every shape has one, and it gets shorter as your score climbs.</figcaption></figure>
+                    <figure><img src="assets/shots/08.webp" width="560" height="1217" alt="One life: Three lanes, no second chances." loading="lazy" decoding="async" /><figcaption><strong>One life</strong>Three lanes, no second chances.</figcaption></figure>
+                    <figure><img src="assets/shots/09.webp" width="560" height="1217" alt="World record: Every run is ranked against every other player." loading="lazy" decoding="async" /><figcaption><strong>World record</strong>Every run is ranked against every other player.</figcaption></figure>
                 </div>
-                <ul class="gallery-track" tabindex="0" aria-label="Oktomatch screenshots">
-                    <li><img src="assets/shots/01.webp" width="560" height="1217" alt="Swipe up if it matches, down if it doesn&rsquo;t" loading="lazy" decoding="async" /></li>
-                    <li><img src="assets/shots/02.webp" width="560" height="1217" alt="Sixty seconds on the clock" loading="lazy" decoding="async" /></li>
-                    <li><img src="assets/shots/03.webp" width="560" height="1217" alt="Two lanes at once on Medium" loading="lazy" decoding="async" /></li>
-                    <li><img src="assets/shots/04.webp" width="560" height="1217" alt="Three lanes on Hard" loading="lazy" decoding="async" /></li>
-                    <li><img src="assets/shots/05.webp" width="560" height="1217" alt="Pick your pressure: two modes, three difficulties" loading="lazy" decoding="async" /></li>
-                    <li><img src="assets/shots/06.webp" width="560" height="1217" alt="Sudden Death: one wrong swipe ends the run" loading="lazy" decoding="async" /></li>
-                    <li><img src="assets/shots/07.webp" width="560" height="1217" alt="Every shape has a deadline that gets shorter as your score climbs" loading="lazy" decoding="async" /></li>
-                    <li><img src="assets/shots/08.webp" width="560" height="1217" alt="Three lanes, one life" loading="lazy" decoding="async" /></li>
-                    <li><img src="assets/shots/09.webp" width="560" height="1217" alt="Chase the world record" loading="lazy" decoding="async" /></li>
-                </ul>
+                <div class="wrap gallery-ctrl">
+                    <button class="arrow" type="button" id="g-prev" aria-label="Previous screens"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg></button>
+                    <button class="arrow" type="button" id="g-next" aria-label="Next screens"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg></button>
+                </div>
             </div>
         </section>
 
